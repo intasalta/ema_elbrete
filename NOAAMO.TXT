@@ -1,13 +1,13 @@
-                   RESUMEN CLIMATOLÓGICO MENSUAL para DIC. 2026
+                   MONTHLY CLIMATOLOGICAL SUMMARY for DEC. 2026
 
-NOMBRE: ema_SPMF   CIUDAD:    PROVINCIA:  
-ALT:  1092 m  LAT:  24° 14' 13" S  LONG:  65° 10' 59" W
+NAME: ema_SPMF   CITY:    STATE:  
+ELEV:  1092 m  LAT:  24° 14' 13" S  LONG:  65° 10' 59" W
 
-                   TEMPERATURA (°C), LLUVIA  (mm), VELOCIDAD DEL VIENTO (km/h)
+                   TEMPERATURE (°C), RAIN  (mm), WIND SPEED (km/hr)
 
-                                      GRAD  GRAD        VEL
-    TEMP                              DIA   DIA         VIEN                 DIR
-DIA MED   MAX   HORA   MIN     HORA   CAL.  FRIO  LLUV  MED   MAX    HORA    DOM
+                                      HEAT  COOL        AVG
+    MEAN                              DEG   DEG         WIND                 DOM
+DAY TEMP  HIGH   TIME   LOW    TIME   DAYS  DAYS  RAIN  SPEED HIGH   TIME    DIR
 ------------------------------------------------------------------------------------
  1  32.8  70.0  11:00a  21.2   8:30a   0.0   3.9   0.0   1.4  20.9   2:00p    SE
  2  19.9  23.7   4:00p  16.2  10:30a   0.1   1.0   0.2   1.1  24.1   9:30p     S
@@ -15,7 +15,7 @@ DIA MED   MAX   HORA   MIN     HORA   CAL.  FRIO  LLUV  MED   MAX    HORA    DOM
  4  15.3  19.0   3:30p  13.6  12:30a   3.0   0.0   0.8   0.3   6.4   7:00a     S
  5  18.5  24.7   4:30p  14.8   7:00a   1.2   1.4   0.4   0.8  17.7   2:30p   SSE
  6  22.9  32.3   5:00p  12.3   7:00a   1.1   5.6   0.0   2.3  22.5   8:30p   SSE
- 7  23.1  31.5   2:00p  16.6   6:30a   0.2   3.1   0.0   1.0  16.1  10:30a     S
+ 7  23.3  31.5   2:00p  16.6   6:30a   0.2   3.3   0.0   1.0  17.7   3:00p     S
  8
  9
 10
@@ -41,12 +41,12 @@ DIA MED   MAX   HORA   MIN     HORA   CAL.  FRIO  LLUV  MED   MAX    HORA    DOM
 30
 31
 -------------------------------------------------------------------------------------
-    21.2  70.0     1    12.3     6     8.3  14.9   4.4   1.1  24.1     2       S
+    21.2  70.0     1    12.3     6     8.3  15.2   4.4   1.1  24.1     2       S
 
-Máx >=  32.0:  2
-Máx <=   0.0:  0
-Mín <=   0.0:  0
-Mín <= -18.0:  0
-Lluvia Max: 3.00 EL 03/12/26
-Días de Lluvia: 4 (> .2 mm) 1 (> 2 mm) 0 (> 20 mm)
-Base Calor:  18.3  Base Frío:  18.3  Método: Integración
+Max >=  32.0:  2
+Max <=   0.0:  0
+Min <=   0.0:  0
+Min <= -18.0:  0
+Max Rain: 3.00 ON 03/12/26
+Days of Rain: 4 (> .2 mm) 1 (> 2 mm) 0 (> 20 mm)
+Heat Base:  18.3  Cool Base:  18.3  Method: Integration
